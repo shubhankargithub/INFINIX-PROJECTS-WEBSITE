@@ -1,0 +1,134 @@
+{
+  "projects": {
+    "infinix-square": {
+      "name": "Infinix Square",
+      "location": "HAL Industrial Estate, Bengaluru",
+      "sourcePages": [
+        {
+          "label": "Office Hub listing",
+          "url": "https://www.office-hub.com/in/listings/150-person-private-office-b-4-b-5-b-6-hal-industrial-estate-hal-gb-quarters-vibhutipura-bengaluru-karnataka-560037-a0tQg00000cpQfOIAU"
+        }
+      ]
+    },
+    "infinix-pearl": {
+      "name": "Infinix Pearl",
+      "location": "Koramangala, Bengaluru",
+      "sourcePages": [
+        {
+          "label": "myHQ listing",
+          "url": "https://myhq.in/office-space-for-rent/infinix-pearl-koramangala"
+        },
+        {
+          "label": "Toshiba address verification",
+          "url": "https://www.toshiba-tsip.com/contact-us.aspx"
+        }
+      ]
+    },
+    "infinix-palladium": {
+      "name": "Infinix Palladium",
+      "location": "Whitefield, Bengaluru",
+      "sourcePages": [
+        {
+          "label": "WeWork property page",
+          "url": "https://wework.co.in/bangalore/whitefield/infinix-palladium/"
+        },
+        {
+          "label": "Winmark project page",
+          "url": "https://www.winmarkprojects.com/infinix.html"
+        }
+      ]
+    }
+  },
+  "images": [
+    {
+      "id": "sq-01",
+      "project": "infinix-square",
+      "label": "Image 1 (1600x720)",
+      "url": "https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/55904/Serviced-Office-(Classic)-Karnataka-Bengaluru-B-4-B-5--2024-02-19-2.webp",
+      "providedUrl": "https://ik.imagekit.io/officehub/tr%3Aw-1600%2Ch-720%2Cfo-auto/https%3A/officehub.s3.amazonaws.com/Assets/images/55904/Serviced-Office-%28Classic%29-Karnataka-Bengaluru-B-4-B-5--2024-02-19-2.webp",
+      "urlNote": "Provided URL was percent-encoded (tr%3Aw-1600%2C... / %28Classic%29); ImageKit returned 404 for that form. Decoded equivalent supplied by brief returns 200.",
+      "declaredSubject": "Managed workspace, Office Hub listing"
+    },
+    {
+      "id": "sq-02",
+      "project": "infinix-square",
+      "label": "Image 2 (700x360)",
+      "url": "https://ik.imagekit.io/officehub/tr:w-700,h-360,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/55904/Serviced-Office-(Classic)-Karnataka-Bengaluru-B-4-B-5--2024-02-19-4.webp",
+      "providedUrl": "https://ik.imagekit.io/officehub/tr%3Aw-700%2Ch-360%2Cfo-auto/https%3A/officehub.s3.amazonaws.com/Assets/images/55904/Serviced-Office-%28Classic%29-Karnataka-Bengaluru-B-4-B-5--2024-02-19-4.webp",
+      "urlNote": "Provided URL was percent-encoded; ImageKit returned 404. Decoded equivalent returns 200.",
+      "declaredSubject": "Managed workspace, Office Hub listing"
+    },
+    {
+      "id": "sq-03",
+      "project": "infinix-square",
+      "label": "Image 3 (700x360)",
+      "url": "https://ik.imagekit.io/officehub/tr:w-700,h-360,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/55904/Serviced-Office-(Classic)-Karnataka-Bengaluru-B-4-B-5--2024-02-19-5.webp",
+      "providedUrl": "https://ik.imagekit.io/officehub/tr%3Aw-700%2Ch-360%2Cfo-auto/https%3A/officehub.s3.amazonaws.com/Assets/images/55904/Serviced-Office-%28Classic%29-Karnataka-Bengaluru-B-4-B-5--2024-02-19-5.webp",
+      "urlNote": "Provided URL was percent-encoded; ImageKit returned 404. Decoded equivalent returns 200.",
+      "declaredSubject": "Managed workspace, Office Hub listing"
+    },
+    {
+      "id": "pe-01",
+      "project": "infinix-pearl",
+      "label": "Direct exterior image",
+      "url": "https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/infinix-pearl-koramangala/commercial-leasing/yx7bss.jpg",
+      "declaredSubject": "Property-specific exterior, myHQ"
+    },
+    {
+      "id": "pa-01",
+      "project": "infinix-palladium",
+      "label": "WeWork Image 1",
+      "url": "https://d15ity06jx8bil.cloudfront.net/media/1-4b55ca56/v1/943.webp",
+      "declaredSubject": "WeWork interior/facility"
+    },
+    {
+      "id": "pa-02",
+      "project": "infinix-palladium",
+      "label": "WeWork Image 2",
+      "url": "https://d15ity06jx8bil.cloudfront.net/media/2-f6d349bd/v1/943.webp",
+      "declaredSubject": "WeWork interior/facility"
+    },
+    {
+      "id": "pa-03",
+      "project": "infinix-palladium",
+      "label": "WeWork Image 3",
+      "url": "https://d15ity06jx8bil.cloudfront.net/media/3-66327aa0/v1/943.webp",
+      "declaredSubject": "WeWork interior/facility"
+    },
+    {
+      "id": "pa-04",
+      "project": "infinix-palladium",
+      "label": "WeWork Image 4",
+      "url": "https://d15ity06jx8bil.cloudfront.net/media/4-b0f11eb5/v1/943.webp",
+      "declaredSubject": "WeWork interior/facility"
+    },
+    {
+      "id": "pa-05",
+      "project": "infinix-palladium",
+      "label": "WeWork Image 5",
+      "url": "https://d15ity06jx8bil.cloudfront.net/media/5-217fbd2a/v1/943.webp",
+      "declaredSubject": "WeWork interior/facility"
+    },
+    {
+      "id": "pa-06",
+      "project": "infinix-palladium",
+      "label": "WeWork Image 6",
+      "url": "https://d15ity06jx8bil.cloudfront.net/media/6-a2ddc151/v1/943.webp",
+      "declaredSubject": "WeWork interior/facility"
+    },
+    {
+      "id": "pa-07",
+      "project": "infinix-palladium",
+      "label": "WeWork Image 7",
+      "url": "https://d15ity06jx8bil.cloudfront.net/media/7-17a5f83e/v1/943.webp",
+      "declaredSubject": "WeWork interior/facility"
+    },
+    {
+      "id": "pa-08",
+      "project": "infinix-palladium",
+      "label": "Additional project visual",
+      "url": "https://www.winmarkprojects.com/assets/images/blog/infiniximage.jpg",
+      "declaredSubject": "Winmark project visual, status unverified"
+    }
+  ]
+}

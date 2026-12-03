@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --page-x: clamp(1.25rem, 5vw, 5rem);
+    --rule: rgba(243, 238, 228, 0.12);
+  }
+
+  * {
+    @apply border-line;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-ink text-ivory font-sans antialiased;
+    background-image:
+      radial-gradient(80rem 40rem at 12% -10%, rgba(216, 193, 154, 0.07), transparent 60%),
+      radial-gradient(60rem 30rem at 100% 0%, rgba(138, 113, 80, 0.06), transparent 55%);
+  }
+
+  ::selection {
+    background: #d8c19a;
+    color: #08090a;
+  }
+
+  :focus-visible {
+    outline: 1px solid #d8c19a;
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-light;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    font: inherit;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-sans text-[0.68rem] font-medium uppercase tracking-eyebrow text-champagne;
+  }
+
+  .rule {
+    @apply h-px w-full bg-line;
+  }
+
+  .link-underline {
+    @apply relative inline-flex items-center gap-2 text-ivory transition-colors duration-300 hover:text-champagne;
+  }
+
+  .link-underline::after {
+    content: "";
+    @apply absolute -bottom-1 left-0 h-px w-full origin-right scale-x-100 bg-champagne/60 transition-transform duration-500 ease-luxury;
+  }
+
+  .link-underline:hover::after {
+    @apply origin-left scale-x-0;
+  }
+
+  .pod {
+    @apply border border-line bg-ink-800/60 backdrop-blur-sm;
+  }
+
+  .display-rule {
+    @apply border-t border-line pt-6;
+  }
+}
+
+@layer utilities {
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  }
+
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  }
+
+  .text-shadow-lux {
+    text-shadow: 0 1px 30px rgba(0, 0, 0, 0.35);
+  }
+}

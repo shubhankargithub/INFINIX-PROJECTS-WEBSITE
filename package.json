@@ -1,0 +1,36 @@
+{
+  "name": "infinix-projects-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "verify:assets": "node tools/verify.mjs",
+    "test:e2e": "node tools/e2e.mjs prod",
+    "test:e2e:dev": "node tools/e2e.mjs dev",
+    "test:form": "node tools/form-test.mjs",
+    "capture": "node tools/screenshots.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^12.43.0",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.5.29",
+    "postcss": "^8.4.49",
+    "puppeteer-core": "^23.11.1",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.7.0"
+  }
+}
